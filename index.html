@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Fresh Start | Premium Plant Nursery</title>
+    <meta name="description" content="Discover premium indoor and outdoor plants to breathe life into your space at A Fresh Start Plant Nursery.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">A Fresh Start.</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Indoor Plants</a></li>
+                <li><a href="#outdoor">Outdoor Plants</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cart" id="nav-cart">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                <span class="cart-badge" id="cart-badge">0</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content fade-up">
+            <h1 class="hero-title">Breathe Life<br>Into Your Space.</h1>
+            <p class="hero-subtitle">Curated, premium greenery for the modern home. Find your perfect botanical companion and start fresh.</p>
+            <div class="hero-buttons">
+                <a href="#shop" class="btn btn-primary">Shop Collection</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-image-container fade-in">
+            <div class="blob-bg"></div>
+            <img src="images/hero.png" alt="Beautiful vibrant indoor plant" class="hero-img">
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="shop" class="featured">
+        <div class="section-header fade-up">
+            <h2 class="section-title">Indoor Plants</h2>
+            <p class="section-subtitle">Perfect companions for your living spaces.</p>
+        </div>
+        
+        <div class="product-grid">
+            <!-- Product Card 1 -->
+            <div class="product-card fade-up">
+                <div class="card-img-wrapper">
+                    <img src="images/fern.png" alt="Lush Green Fern" class="card-img">
+                    <div class="card-overlay">
+                        <button class="btn btn-icon add-to-cart-btn" data-name="Boston Fern" data-img="images/fern.png">Add to Cart</button>
+                        <button class="btn btn-primary buy-now-btn" data-name="Boston Fern" data-img="images/fern.png">Buy Now</button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Boston Fern</h3>
+                    <div class="price-qty-row">
+                        <p class="product-price" data-price="35.00">$35.00</p>
+                        <div class="qty-selector">
+                            <button class="qty-btn minus" type="button">-</button>
+                            <input type="number" class="qty-input" value="1" min="1" max="10">
+                            <button class="qty-btn plus" type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="product-card fade-up" style="transition-delay: 0.2s;">
+                <div class="card-img-wrapper">
+                    <img src="images/monstera.png" alt="Trendy Monstera" class="card-img">
+                    <div class="card-overlay">
+                        <button class="btn btn-icon add-to-cart-btn" data-name="Monstera Deliciosa" data-img="images/monstera.png">Add to Cart</button>
+                        <button class="btn btn-primary buy-now-btn" data-name="Monstera Deliciosa" data-img="images/monstera.png">Buy Now</button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Monstera Deliciosa</h3>
+                    <div class="price-qty-row">
+                        <p class="product-price" data-price="55.00">$55.00</p>
+                        <div class="qty-selector">
+                            <button class="qty-btn minus" type="button">-</button>
+                            <input type="number" class="qty-input" value="1" min="1" max="10">
+                            <button class="qty-btn plus" type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="product-card fade-up" style="transition-delay: 0.4s;">
+                <div class="card-img-wrapper">
+                    <img src="images/snake_plant.png" alt="Snake Plant" class="card-img">
+                    <div class="card-overlay">
+                        <button class="btn btn-icon add-to-cart-btn" data-name="Snake Plant" data-img="images/snake_plant.png">Add to Cart</button>
+                        <button class="btn btn-primary buy-now-btn" data-name="Snake Plant" data-img="images/snake_plant.png">Buy Now</button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Snake Plant</h3>
+                    <div class="price-qty-row">
+                        <p class="product-price" data-price="45.00">$45.00</p>
+                        <div class="qty-selector">
+                            <button class="qty-btn minus" type="button">-</button>
+                            <input type="number" class="qty-input" value="1" min="1" max="10">
+                            <button class="qty-btn plus" type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="product-card fade-up" style="transition-delay: 0.6s;">
+                <div class="card-img-wrapper">
+                    <img src="images/peace_lily.png" alt="Peace Lily" class="card-img">
+                    <div class="card-overlay">
+                        <button class="btn btn-icon add-to-cart-btn" data-name="Peace Lily" data-img="images/peace_lily.png">Add to Cart</button>
+                        <button class="btn btn-primary buy-now-btn" data-name="Peace Lily" data-img="images/peace_lily.png">Buy Now</button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Peace Lily</h3>
+                    <div class="price-qty-row">
+                        <p class="product-price" data-price="40.00">$40.00</p>
+                        <div class="qty-selector">
+                            <button class="qty-btn minus" type="button">-</button>
+                            <input type="number" class="qty-input" value="1" min="1" max="10">
+                            <button class="qty-btn plus" type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Outdoor Plants -->
+    <section id="outdoor" class="featured" style="padding-top: 2rem;">
+        <div class="section-header fade-up">
+            <h2 class="section-title">Outdoor Plants</h2>
+            <p class="section-subtitle">Durable and striking plants for your garden or patio.</p>
+        </div>
+        
+        <div class="product-grid">
+            <!-- Product Card 5 -->
+            <div class="product-card fade-up">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1592150621744-aca64f48394a?w=500&q=80" alt="Boxwood Shrub" class="card-img">
+                    <div class="card-overlay">
+                        <button class="btn btn-icon add-to-cart-btn" data-name="Boxwood Shrub" data-img="https://images.unsplash.com/photo-1592150621744-aca64f48394a?w=500&q=80">Add to Cart</button>
+                        <button class="btn btn-primary buy-now-btn" data-name="Boxwood Shrub" data-img="https://images.unsplash.com/photo-1592150621744-aca64f48394a?w=500&q=80">Buy Now</button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Boxwood Shrub</h3>
+                    <div class="price-qty-row">
+                        <p class="product-price" data-price="25.00">$25.00</p>
+                        <div class="qty-selector">
+                            <button class="qty-btn minus" type="button">-</button>
+                            <input type="number" class="qty-input" value="1" min="1" max="10">
+                            <button class="qty-btn plus" type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 6 -->
+            <div class="product-card fade-up" style="transition-delay: 0.2s;">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1604762512697-b15ea7147a61?w=500&q=80" alt="Lavender Plant" class="card-img">
+                    <div class="card-overlay">
+                        <button class="btn btn-icon add-to-cart-btn" data-name="Lavender Plant" data-img="https://images.unsplash.com/photo-1604762512697-b15ea7147a61?w=500&q=80">Add to Cart</button>
+                        <button class="btn btn-primary buy-now-btn" data-name="Lavender Plant" data-img="https://images.unsplash.com/photo-1604762512697-b15ea7147a61?w=500&q=80">Buy Now</button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Lavender Plant</h3>
+                    <div class="price-qty-row">
+                        <p class="product-price" data-price="20.00">$20.00</p>
+                        <div class="qty-selector">
+                            <button class="qty-btn minus" type="button">-</button>
+                            <input type="number" class="qty-input" value="1" min="1" max="10">
+                            <button class="qty-btn plus" type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 7 -->
+            <div class="product-card fade-up" style="transition-delay: 0.4s;">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1558293842-c0fd3db86157?w=500&q=80" alt="Japanese Maple" class="card-img">
+                    <div class="card-overlay">
+                        <button class="btn btn-icon add-to-cart-btn" data-name="Japanese Maple" data-img="https://images.unsplash.com/photo-1558293842-c0fd3db86157?w=500&q=80">Add to Cart</button>
+                        <button class="btn btn-primary buy-now-btn" data-name="Japanese Maple" data-img="https://images.unsplash.com/photo-1558293842-c0fd3db86157?w=500&q=80">Buy Now</button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Japanese Maple</h3>
+                    <div class="price-qty-row">
+                        <p class="product-price" data-price="120.00">$120.00</p>
+                        <div class="qty-selector">
+                            <button class="qty-btn minus" type="button">-</button>
+                            <input type="number" class="qty-input" value="1" min="1" max="10">
+                            <button class="qty-btn plus" type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 8 -->
+            <div class="product-card fade-up" style="transition-delay: 0.6s;">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1584448554270-4fdfd88f63ac?w=500&q=80" alt="Bougainvillea" class="card-img">
+                    <div class="card-overlay">
+                        <button class="btn btn-icon add-to-cart-btn" data-name="Bougainvillea" data-img="https://images.unsplash.com/photo-1584448554270-4fdfd88f63ac?w=500&q=80">Add to Cart</button>
+                        <button class="btn btn-primary buy-now-btn" data-name="Bougainvillea" data-img="https://images.unsplash.com/photo-1584448554270-4fdfd88f63ac?w=500&q=80">Buy Now</button>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Bougainvillea</h3>
+                    <div class="price-qty-row">
+                        <p class="product-price" data-price="45.00">$45.00</p>
+                        <div class="qty-selector">
+                            <button class="qty-btn minus" type="button">-</button>
+                            <input type="number" class="qty-input" value="1" min="1" max="10">
+                            <button class="qty-btn plus" type="button">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-grid">
+            <div class="about-text fade-up">
+                <h2 class="section-title">Cultivating Serenity.</h2>
+                <p>At <strong>A Fresh Start</strong>, we believe that bringing nature indoors transforms a house into a home. Our expert horticulturists ethically source and nurture every plant to ensure you receive only the healthiest greenery.</p>
+                <ul class="features-list">
+                    <li>✓ Hand-delivered with care</li>
+                    <li>✓ Expert plant care guidance</li>
+                    <li>✓ Eco-friendly packaging</li>
+                </ul>
+            </div>
+            <div class="about-stats fade-up" style="transition-delay: 0.2s;">
+                <div class="stat-box">
+                    <h4 class="stat-num">500+</h4>
+                    <p class="stat-label">Plant Varieties</p>
+                </div>
+                <div class="stat-box">
+                    <h4 class="stat-num">10k+</h4>
+                    <p class="stat-label">Happy Customers</p>
+                </div>
+                <div class="stat-box">
+                    <h4 class="stat-num">100%</h4>
+                    <p class="stat-label">Organic Soil</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">A Fresh Start.</a>
+                <p>Your journey to a greener home begins here.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <p>Subscribe for plant care tips and new arrivals.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 A Fresh Start Nursery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be dynamically injected here -->
+            <p class="empty-cart-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn btn-primary checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
